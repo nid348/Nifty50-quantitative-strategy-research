@@ -1,4 +1,4 @@
-"""Track B candidate v6: intraday trend confirmed by lagged FII index-futures positioning.
+"""Intraday trend confirmed by lagged FII index-futures positioning.
 The daily positioning row is shifted by one session before it is mapped to intraday bars.
 This combines a price trend signal with a distinct participant-positioning input.
 """
