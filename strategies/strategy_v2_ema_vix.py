@@ -1,4 +1,4 @@
-"""Track B candidate v2: multi-timeframe EMA trend with prior-day VIX risk filter.
+"""Multi-timeframe EMA trend with prior-day VIX risk filter.
 
 The signal is decided at each 15-minute close and the engine fills next bar open.
 Only prior-day daily VIX is used, so the strategy does not use same-day daily data.
